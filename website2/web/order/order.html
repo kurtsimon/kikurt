@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Ice Cream</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="../script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🍦 ORDER ICE CREAM </h1>
+    <p>FLAVOR</MENU></p>
+
+    <div class="flavors">
+      <button class="flavor-btn" data-flavor="Vanilla" aria-label="Vanilla">
+        <img src="../vanilla.png" alt="Vanilla ice cream">
+        <span>Vanilla</span>
+      </button>
+
+      <button class="flavor-btn" data-flavor="Chocolate" aria-label="Chocolate">
+        <img src="../chocolate.png" alt="Chocolate ice cream">
+        <span>Chocolate</span>
+      </button>
+
+      <button class="flavor-btn" data-flavor="Strawberry" aria-label="Strawberry">
+        <img src="../strawberry.png" alt="Strawberry ice cream">
+        <span>Strawberry</span>
+      </button>
+
+      <button class="flavor-btn" data-flavor="Mint" aria-label="Mint">
+        <img src="../mint.png" alt="Mint ice cream">
+        <span>Mint</span>
+      </button>
+    </div>
+
+    <div id="receipt" class="hidden">
+      <p id="receipt-text"></p>
+      <button id="close-receipt">Close</button>
+      <button onclick="window.print()">Download Receipt</button>
+    </div>
+  </div>
+</body>
+</html>

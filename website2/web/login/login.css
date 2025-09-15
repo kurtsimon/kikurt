@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #A8FBD3, #5682B1);
+  color: #333;
+}
+
+/* Container */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: 5682B1;
+}
+
+.container p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Toggle buttons */
+.form-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-toggle button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #A8FBD3;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.form-toggle button:hover {
+  background: #6a11cb;
+}
+
+/* Forms */
+.form {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form.active {
+  display: flex;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+button[type="submit"] {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #6a11cb;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background: 5682B1;
+}
+
+/* Note text */
+.note {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #777;
+}
